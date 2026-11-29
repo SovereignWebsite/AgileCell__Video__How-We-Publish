@@ -1,0 +1,18 @@
+{
+  "cell": "AgileCell__Video__How-We-Publish",
+  "title": "How we publish",
+  "topic": "video",
+  "name": "how-we-publish",
+  "address": "https://how-we-publish.video.cells.sovereignweb.site",
+  "description": "How we publish: the cell that films and posts our work to social channels, from brief to approved release.",
+  "lead": "c.productions-social@SovereignWebsite.dinis",
+  "maintainer": "conductor.c@SovereignWebsite.dinis",
+  "members": [],
+  "status": "forming",
+  "started": "",
+  "ends": "",
+  "outputs": {
+    "video": "GitHub Releases of this repository, one per approved version",
+    "working_media": "sgit vault (not git)"
+  }
+}
